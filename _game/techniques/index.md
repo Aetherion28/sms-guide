@@ -7,5 +7,5 @@ has_children: true
 ---
 # Techniques  
 
-- [Unused Tech](/techniques/unused-tech/)
+- [Unused Tech]({{ '/techniques/unused-tech/' | relative_url }})
 
